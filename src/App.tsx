@@ -60,7 +60,7 @@ export default function App() {
           {/* Desktop Navigation Links */}
           <nav className="hidden md:flex items-center gap-8 h-full">
             {[
-              { id: 'home', label: 'Home' },
+              { id: 'home', label: 'House' },
               { id: 'career', label: 'Career' },
               { id: 'reading', label: 'Reading' },
               { id: 'games', label: 'Games' },
