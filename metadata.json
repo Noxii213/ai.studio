@@ -1,0 +1,6 @@
+{
+  "name": "Student Portfolio",
+  "description": "성장하는 즐거움, 박시후의 고등학생 포트폴리오. 진로 로드맵, 독서 기록, 미니게임 개발 연구 및 지능형 급식 도우미 연동.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
